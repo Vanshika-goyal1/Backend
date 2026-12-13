@@ -85,5 +85,19 @@ namespace LearningApplication.Controllers
 
             return Ok(topStudents);
         }
+
+        [HttpGet("by-std")]
+        public IActionResult GetStudentByStd([FromQuery] int std)
+        {
+            var filteredStudent = students
+                                   .Where(s => s.Std == std)
+                                   .ToList();
+
+            if(!filteredStudent.Any())
+            {
+                return NotFound("No students found in this class");
+            }
+            return Ok(filteredStudent);
+        }
         }
     }
