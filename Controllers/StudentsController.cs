@@ -38,5 +38,52 @@ namespace LearningApplication.Controllers
             {
                 return Ok(students);
             }
+
+        [HttpGet("search")]
+        public IActionResult GetStudentByName([FromQuery] string name)
+        {
+            var student = students.FirstOrDefault(
+                s => s.FirstName.Equals(name, StringComparison.OrdinalIgnoreCase)
+                );
+
+            if(student == null)
+            {
+                return NotFound("Student not found");
+            }
+
+            int totalMarks = student.Subjects.Sum(s => s.Marks);
+
+            return Ok(new
+            {
+                student.FirstName,
+                student.LastName,
+                student.Std,
+                student.Subjects,
+                TotalMarks = totalMarks
+            });
+        }
+
+       [HttpGet("Top3")]
+       public IActionResult GetTopStudents()
+        {
+            var topStudents = students
+                .Select(s => new
+                {
+                    Student = s,
+                    TotalMarks = s.Subjects.Sum(subject => subject.Marks)
+                })
+                .OrderByDescending(x => x.TotalMarks)
+                .Take(3)
+                .Select(x => new
+                {
+                    x.Student.FirstName,
+                    x.Student.LastName,
+                    x.Student.Std,
+                    x.TotalMarks
+                })
+                .ToList();
+
+            return Ok(topStudents);
+        }
         }
     }
