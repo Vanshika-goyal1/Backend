@@ -1,0 +1,113 @@
+﻿
+[
+  {
+    "firstName": "Aarav",
+    "lastName": "Sharma",
+    "std": 10,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 85 },
+      { "subjectName": "Chemistry", "marks": 90 },
+      { "subjectName": "Mathematics", "marks": 95 },
+      { "subjectName": "English", "marks": 78 }
+    ]
+  },
+  {
+    "firstName": "Parv",
+    "lastName": "Jindal",
+    "std": 10,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 76 },
+      { "subjectName": "Chemistry", "marks": 88 },
+      { "subjectName": "Mathematics", "marks": 92 },
+      { "subjectName": "English", "marks": 81 }
+    ]
+  },
+  {
+    "firstName": "Shubhra",
+    "lastName": "Singla",
+    "std": 9,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 91 },
+      { "subjectName": "Chemistry", "marks": 84 },
+      { "subjectName": "Mathematics", "marks": 89 },
+      { "subjectName": "English", "marks": 94 }
+    ]
+  },
+  {
+    "firstName": "Moksh",
+    "lastName": "Mahajan",
+    "std": 9,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 68 },
+      { "subjectName": "Chemistry", "marks": 73 },
+      { "subjectName": "Mathematics", "marks": 80 },
+      { "subjectName": "English", "marks": 75 }
+    ]
+  },
+  {
+    "firstName": "Sid",
+    "lastName": "Malhotra",
+    "std": 8,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 88 },
+      { "subjectName": "Chemistry", "marks": 79 },
+      { "subjectName": "Mathematics", "marks": 96 },
+      { "subjectName": "English", "marks": 85 }
+    ]
+  },
+  {
+    "firstName": "Ananya",
+    "lastName": "Chauhan",
+    "std": 10,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 95 },
+      { "subjectName": "Chemistry", "marks": 93 },
+      { "subjectName": "Mathematics", "marks": 97 },
+      { "subjectName": "English", "marks": 91 }
+    ]
+  },
+  {
+    "firstName": "Rohan",
+    "lastName": "Singh",
+    "std": 8,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 72 },
+      { "subjectName": "Chemistry", "marks": 69 },
+      { "subjectName": "Mathematics", "marks": 78 },
+      { "subjectName": "English", "marks": 82 }
+    ]
+  },
+  {
+    "firstName": "Ishita",
+    "lastName": "Jindal",
+    "std": 9,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 89 },
+      { "subjectName": "Chemistry", "marks": 95 },
+      { "subjectName": "Mathematics", "marks": 87 },
+      { "subjectName": "English", "marks": 90 }
+    ]
+  },
+  {
+    "firstName": "Kabir",
+    "lastName": "Arora",
+    "std": 10,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 65 },
+      { "subjectName": "Chemistry", "marks": 78 },
+      { "subjectName": "Mathematics", "marks": 72 },
+      { "subjectName": "English", "marks": 70 }
+    ]
+  },
+  {
+    "firstName": "Diya",
+    "lastName": "Joshi",
+    "std": 8,
+    "subjects": [
+      { "subjectName": "Physics", "marks": 98 },
+      { "subjectName": "Chemistry", "marks": 92 },
+      { "subjectName": "Mathematics", "marks": 94 },
+      { "subjectName": "English", "marks": 96 }
+    ]
+  }
+]
